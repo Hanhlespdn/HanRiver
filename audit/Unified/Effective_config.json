@@ -1,0 +1,221 @@
+{
+  "samples_dir": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN",
+  "images_dir": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN",
+  "raw_points_csv": "/content/hanriver_assets_v14/N_2016_2025_GEE_UTF8.csv",
+  "river_seed": "/content/drive/MyDrive/02_NGHIEN_CUU_KHOA_HOC/01_Song_Han/GEE_Exports_HanRiver/SONGHAN.shp",
+  "output_root": "/content/drive/MyDrive/02_NGHIEN_CUU_KHOA_HOC/01_Song_Han/GEE_Exports_HanRiver/HanRiver_V14_Unified_Q1_SCIE",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "start_year": 2016,
+  "end_year": 2025,
+  "execution_mode": "FULL",
+  "resume": true,
+  "resume_run": "",
+  "expected_crs": "EPSG:32649",
+  "minimum_observations": 2,
+  "csv_raster_rtol": 5e-05,
+  "csv_raster_atol": 2e-05,
+  "coordinate_tolerance_m": 1.0,
+  "ml": {
+    "model_names": [
+      "LightGBM",
+      "CatBoost",
+      "HistGB"
+    ],
+    "block_m": 1500.0,
+    "buffer_m": 300.0,
+    "outer_folds": 4,
+    "inner_folds": 3,
+    "origin_shifts": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "n_candidates": 3,
+    "seed": 42,
+    "n_jobs": 2,
+    "min_train_class": 10,
+    "min_test_class": 3,
+    "stack_ridge": 0.02,
+    "candidate_iterations": 160
+  },
+  "year_overrides": {},
+  "inference": {
+    "window_size": 256,
+    "batch_size": 32768
+  },
+  "gis_models": [
+    "LightGBM",
+    "CatBoost",
+    "HistGB",
+    "Uniform",
+    "SpatialStack",
+    "NDWI_zero",
+    "NDWI_otsu",
+    "NDWI_opt",
+    "MNDWI_zero",
+    "MNDWI_otsu",
+    "MNDWI_opt",
+    "AWEI_nsh_zero",
+    "AWEI_nsh_otsu",
+    "AWEI_nsh_opt",
+    "NDWI_sceneOtsu",
+    "NDWI_areaOtsu",
+    "MNDWI_sceneOtsu",
+    "MNDWI_areaOtsu",
+    "AWEI_nsh_sceneOtsu",
+    "AWEI_nsh_areaOtsu",
+    "AWEI_sh_sceneOtsu",
+    "AWEI_sh_areaOtsu",
+    "AWEI_sh_zero",
+    "AWEI_sh_otsu",
+    "AWEI_sh_opt",
+    "Logistic_spectral6"
+  ],
+  "use_river_seed": true,
+  "connectivity": 4,
+  "minimum_patch_pixels": 4,
+  "export_vectors": true,
+  "make_shap": true,
+  "make_planform": true,
+  "include_index_baselines": true,
+  "reports": {
+    "bootstrap_reps": 300,
+    "min_bootstrap_groups": 6,
+    "report_dpi": 600,
+    "make_plots": true,
+    "shap_max_samples": 500,
+    "nonprobabilistic_models": [
+      "NDWI",
+      "MNDWI"
+    ],
+    "nonprobabilistic_thresholds": {
+      "NDWI": 0.0,
+      "MNDWI": 0.0
+    },
+    "seed": 42,
+    "n_jobs": 2
+  },
+  "comprehensive": {
+    "enabled": true,
+    "make_plots": true,
+    "dpi": 300,
+    "near_bank_m": 15.0,
+    "small_class_count": 20,
+    "site_decimals": 6,
+    "threshold_delta": 0.05,
+    "uncertainty_maps": true,
+    "uncertainty_window": 256,
+    "export_points_gpkg": true,
+    "spatial_cv_maps": true,
+    "plot_all_folds": false
+  },
+  "planform": {
+    "pairs": [
+      [
+        2016,
+        2020
+      ],
+      [
+        2020,
+        2025
+      ],
+      [
+        2016,
+        2025
+      ]
+    ],
+    "include_consecutive": true,
+    "export_vectors": true,
+    "max_map_pixels": 20000000,
+    "dpi": 300
+  },
+  "benchmark": {
+    "indexes": [
+      "NDWI",
+      "MNDWI",
+      "AWEI_nsh"
+    ],
+    "denominator_eps": 1e-06,
+    "otsu_bins": 256,
+    "bootstrap_reps": 1000,
+    "bootstrap_block_m": 1500.0,
+    "min_bootstrap_groups": 6,
+    "ablation": true,
+    "temporal_transfer": true,
+    "anchor_year": 2021,
+    "temporal_buffer_m": 300.0,
+    "threshold_deltas": [
+      -0.15,
+      -0.1,
+      -0.05,
+      0.0,
+      0.05,
+      0.1,
+      0.15
+    ],
+    "make_figures": true,
+    "figure_dpi": 600,
+    "map_years": [
+      2016,
+      2020,
+      2025
+    ],
+    "external_reference_csv": "",
+    "external_reference_note": "",
+    "external_min_distance_m": 300.0,
+    "vector_export": true,
+    "connected_gis": true,
+    "make_planform": true,
+    "make_shap": true,
+    "max_boundary_pixels": 3000000,
+    "spatial_cv_maps": true,
+    "zip_results": false
+  },
+  "robustness": {
+    "max_raster_pixels": 3000000,
+    "otsu_bins": 256,
+    "n_jobs": 2,
+    "bootstrap_reps": 2000,
+    "bootstrap_blocks": [
+      1000.0,
+      1500.0,
+      2000.0,
+      3000.0
+    ],
+    "min_bootstrap_blocks": 6,
+    "strict_buffers": [
+      300.0,
+      600.0
+    ],
+    "strict_folds": 4,
+    "strict_inner_folds": 3,
+    "strict_candidates": 3,
+    "strict_iterations": 160,
+    "strict_origin_shifts": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "forward": true,
+    "forward_start": 2021,
+    "figure_dpi": 600,
+    "seed": 42
+  }
+}
