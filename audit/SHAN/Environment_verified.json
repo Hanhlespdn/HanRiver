@@ -1,0 +1,37 @@
+{
+  "python": "3.13.18",
+  "executable": "/content/hanriver_envs/py313_ff3c9cb4531c/bin/python",
+  "prefix": "/content/hanriver_envs/py313_ff3c9cb4531c",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "rasterio": "1.5.2",
+    "pyproj": "3.8.0",
+    "shapely": "2.2.0",
+    "geopandas": "1.2.0",
+    "pyogrio": "0.13.0"
+  },
+  "module_paths": {
+    "numpy": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/numpy/__init__.py",
+    "pandas": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/pandas/__init__.py",
+    "scipy": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/scipy/__init__.py",
+    "scikit-learn": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/sklearn/__init__.py",
+    "matplotlib": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/matplotlib/__init__.py",
+    "joblib": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/joblib/__init__.py",
+    "threadpoolctl": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/threadpoolctl.py",
+    "lightgbm": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/lightgbm/__init__.py",
+    "catboost": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/catboost/__init__.py",
+    "rasterio": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/rasterio/__init__.py",
+    "pyproj": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/pyproj/__init__.py",
+    "shapely": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/shapely/__init__.py",
+    "geopandas": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/geopandas/__init__.py",
+    "pyogrio": "/content/hanriver_envs/py313_ff3c9cb4531c/lib/python3.13/site-packages/pyogrio/__init__.py"
+  }
+}

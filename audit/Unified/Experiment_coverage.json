@@ -1,0 +1,57 @@
+{
+  "annual_methods": 26,
+  "annual_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "crossed_methods_per_design": 22,
+  "expected_crossed_designs": [
+    [
+      "LOYO_space",
+      300.0
+    ],
+    [
+      "LOYO_space",
+      600.0
+    ],
+    [
+      "forward_space",
+      300.0
+    ],
+    [
+      "forward_space",
+      600.0
+    ]
+  ],
+  "computed_crossed_designs": [
+    [
+      "LOYO_space",
+      300.0
+    ],
+    [
+      "LOYO_space",
+      600.0
+    ],
+    [
+      "forward_space",
+      300.0
+    ],
+    [
+      "forward_space",
+      600.0
+    ]
+  ],
+  "missing_crossed_designs": [],
+  "infeasible_crossed_origins": [],
+  "n_annual_maps": 260,
+  "all_annual_maps_verified": true,
+  "external_reference_supplied": false
+}

@@ -1,0 +1,25 @@
+{
+  "version": "HanRiver_V14_SHAN_20261205",
+  "period": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "primary": "paired unique annual spatial OOF in the original labelled corridor: 26 methods; equal-year means; pooled descriptive",
+  "spectral": "4 indices x 5 cut rules; sample Otsu and supervised BA fitted only on training; areaOtsu excludes held-out spatial blocks and buffer; sceneOtsu uses unlabelled full target image (transductive)",
+  "support": "maps and mapped area intersect the fixed study polygon, finite 11 predictors and valid index denominators",
+  "ML": "3 base models, Uniform, SpatialStack (simplex weights from inner OOF), spectral-six Logistic Regression; calibration and thresholds training-only",
+  "ablation": "same fixed CatBoost candidate across feature sets, not tuned-vs-untuned",
+  "temporal": "frozen anchor plus LOYO_space and forward_space (22 methods; areaOtsu not evaluated in crossed regimes); adaptive scene Otsu explicitly separate from frozen model",
+  "statistics": "conditional paired bootstrap across fixed OOF and years; approximate simultaneous intervals per scale/metric/contrast family; not equivalence or full-refit uncertainty",
+  "reference": "manual D/N labels are not automatically field observations; optional external references never trained upon",
+  "GIS": "strict study-area support is applied before prediction and before seed connectivity; exact polygon clipping for vector water footprints; change and area statistics use in-domain native pixels",
+  "rank_curves": "threshold variants of each index have identical ROC-AUC/AP; not 26 independent rank-score families"
+}

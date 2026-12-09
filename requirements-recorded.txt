@@ -1,0 +1,15 @@
+# Recorded versions; not an exhaustive lockfile. Python 3.13.18
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+joblib==1.5.3
+threadpoolctl==3.6.0
+lightgbm==4.7.0
+catboost==1.2.10
+rasterio==1.5.2
+pyproj==3.8.0
+shapely==2.2.0
+geopandas==1.2.0
+pyogrio==0.13.0

@@ -1,0 +1,10 @@
+{
+  "source_file": "N_09_25_GEE_UTF8.csv",
+  "source_sha256": "3deddb44180a4d4d27598613429917be11c3463ba3303e552c97ae77ffa15a88",
+  "source_rows": 7686,
+  "selection": "Keep original header and rows with Year in 2016-2025 in original order; do not modify any coordinates or labels.",
+  "selected_rows": 4325,
+  "selected_sha256": "653e392db9823b6792259428fba9e88d1826c17d482a254ca1c347138687fe3f",
+  "retained_annual_training_records": 4160,
+  "verified_against_both_original_run_manifests": true
+}

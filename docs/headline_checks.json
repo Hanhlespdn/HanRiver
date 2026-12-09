@@ -1,0 +1,56 @@
+{
+  "point_years": 4160,
+  "annual_rules": 26,
+  "local_loss_rules": 21,
+  "distinct_mapping_rules": 22,
+  "max_mean_annual_auc": 0.9450697205158306,
+  "max_mean_annual_f1": 0.8773345340734892,
+  "crossed_support": {
+    "LOYO_space_buffer_300": {
+      "point_years": 4160,
+      "methods": 22
+    },
+    "LOYO_space_buffer_600": {
+      "point_years": 4160,
+      "methods": 22
+    },
+    "forward_space_buffer_300": {
+      "point_years": 2309,
+      "methods": 22
+    },
+    "forward_space_buffer_600": {
+      "point_years": 2309,
+      "methods": 22
+    }
+  },
+  "decomposition": {
+    "restricted": {
+      "gain_ha": 26.19,
+      "loss_ha": 48.96,
+      "net_ha": -22.77
+    },
+    "wider_inside": {
+      "gain_ha": 27.0,
+      "loss_ha": 49.05,
+      "net_ha": -22.05
+    },
+    "wider_outside": {
+      "gain_ha": 52.65,
+      "loss_ha": 27.18,
+      "net_ha": 25.47
+    },
+    "wider": {
+      "gain_ha": 79.65,
+      "loss_ha": 76.23,
+      "net_ha": 3.42
+    },
+    "extent_effect_ha": 25.47,
+    "component_effect_ha": 0.72,
+    "total_difference_ha": 26.19,
+    "inside_observed_cells": 10472
+  },
+  "CatBoost_net_300m_ha": -4.14,
+  "CatBoost_net_600m_ha": 1.35,
+  "scope": "Verification from archived predictions and masks, not retraining or independent field validation.",
+  "table_S10_numeric_values_matching": 48
+}

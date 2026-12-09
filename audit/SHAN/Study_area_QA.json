@@ -1,0 +1,37 @@
+{
+  "source_path": "/content/drive/MyDrive/02_NGHIEN_CUU_KHOA_HOC/01_Song_Han/GEE_Exports_HanRiver/SONGHAN.shp",
+  "source_crs": "EPSG:32648",
+  "raster_crs": "EPSG:32649",
+  "source_features": 1,
+  "empty_source_features": 0,
+  "invalid_source_features_repaired": 1,
+  "invalid_after_projection_repaired": 0,
+  "geometry_type": "Polygon",
+  "polygon_bounds_m": [
+    199349.71588421508,
+    1767819.2965648798,
+    206158.0463976225,
+    1781673.1047274151
+  ],
+  "polygon_area_ha": 942.1591235034527,
+  "transform": [
+    30.0,
+    0.0,
+    198330.0,
+    0.0,
+    -30.0,
+    1782700.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "native_height": 530,
+  "native_width": 295,
+  "pixel_area_m2": 900.0,
+  "study_area_pixels": 10473,
+  "study_pixel_area_ha": 942.57,
+  "pixel_rule": "centre inside or on the polygon boundary; interior holes retained",
+  "mask_sha256": "023b7ae24d65577939717c30460ad7780555a8ffd1f37fd4fbad43fa60b92dd7",
+  "reference_scope": "original development corridor",
+  "map_scope": "study area on the original raster grid"
+}

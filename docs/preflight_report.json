@@ -1,0 +1,76 @@
+{
+  "SHAN": {
+    "status": "checked_only",
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "retained_point_years": 4160,
+    "feasible_crossed_folds": 120,
+    "environment": {
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "matplotlib": "3.10.8",
+        "joblib": "1.5.3",
+        "threadpoolctl": "3.6.0",
+        "lightgbm": "4.6.0",
+        "catboost": "1.2.8",
+        "rasterio": "1.5.0",
+        "pyproj": "3.7.2",
+        "shapely": "2.1.2",
+        "geopandas": "1.1.2",
+        "pyogrio": "0.12.1"
+      }
+    }
+  },
+  "Unified": {
+    "status": "checked_only",
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "retained_point_years": 4160,
+    "feasible_crossed_folds": 120,
+    "environment": {
+      "python": "3.13.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "matplotlib": "3.10.8",
+        "joblib": "1.5.3",
+        "threadpoolctl": "3.6.0",
+        "lightgbm": "4.6.0",
+        "catboost": "1.2.8",
+        "rasterio": "1.5.0",
+        "pyproj": "3.7.2",
+        "shapely": "2.1.2",
+        "geopandas": "1.1.2",
+        "pyogrio": "0.12.1"
+      }
+    }
+  }
+}

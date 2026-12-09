@@ -1,0 +1,92 @@
+[
+  {
+    "year": 2016,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2016.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2016.tif",
+    "csv_sha256": "3cc9fc0c13b9965ac9a206552e2d8b515e8f3593bf41e14a541ed5b7bed71579",
+    "raster_sha256": "39d280c4640834d81c65e1ee33360f2feb2c990ba54365d0d69cd8c68e426ef8",
+    "csv_bytes": 138137,
+    "raster_bytes": 4827154
+  },
+  {
+    "year": 2017,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2017.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2017.tif",
+    "csv_sha256": "9c2639a1f5042ec3c4b72c6c778458291974d196a07d87985510994b0d99427e",
+    "raster_sha256": "cdee5c6d327b0b2af02336ec7e17c7f38b2e86ce9b08a38418511d7e7d11d799",
+    "csv_bytes": 115431,
+    "raster_bytes": 4824455
+  },
+  {
+    "year": 2018,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2018.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2018.tif",
+    "csv_sha256": "4587603f766d5cf1a7326dd7b6e80024f29a191329cc890d322bc5cc590a92d3",
+    "raster_sha256": "c869c3fa2ce0bb891620285679855734e5cb15e46ef2c49e65bfcce6909ed5d4",
+    "csv_bytes": 123591,
+    "raster_bytes": 4843777
+  },
+  {
+    "year": 2019,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2019.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2019.tif",
+    "csv_sha256": "ae1450000c86f8d43253c5cc3952b4dde1b127894ae3fbec280e63a5d590c2b9",
+    "raster_sha256": "eb6f46473ee99709b1dc4793aabda695072c02f3ca9a09a6812deed31a4d66e8",
+    "csv_bytes": 171458,
+    "raster_bytes": 4827415
+  },
+  {
+    "year": 2020,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2020.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2020.tif",
+    "csv_sha256": "000bfcc2c2786afc78cf83fcfb2515c9dc46ffc0d80a7853774e40dc677a818d",
+    "raster_sha256": "0861a8b9e7648c7c161e326734e248aa2d59b9e78f686b141b7dc6602de5001f",
+    "csv_bytes": 150032,
+    "raster_bytes": 4840351
+  },
+  {
+    "year": 2021,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2021.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2021.tif",
+    "csv_sha256": "557b7bebadbeda07acb418218dee92d77c85d9955a286600df2d8b6101202b1f",
+    "raster_sha256": "3d1e9e3f03a05f3c35bb64000616d65336ec29284e09f901cfa6160217de5f91",
+    "csv_bytes": 191547,
+    "raster_bytes": 4814764
+  },
+  {
+    "year": 2022,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2022.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2022.tif",
+    "csv_sha256": "ad5c63b367658f986cd81d6963ef4f3737241f1cb2cd22388af3b68a331d6a79",
+    "raster_sha256": "dbdb838ea90a0a325bdfd47fe12e9b5ab5afc7408a8fdf255c1cd884b8d8f544",
+    "csv_bytes": 162607,
+    "raster_bytes": 4837598
+  },
+  {
+    "year": 2023,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2023.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2023.tif",
+    "csv_sha256": "c49e733426bdaf2624bd3cb5119e73231959b8586e105a1ec4a0a4f60937fa0d",
+    "raster_sha256": "4954b13a52cab7a4e9e77c346e430b705660419f63292bbf9e10c56887075ab2",
+    "csv_bytes": 204452,
+    "raster_bytes": 4837852
+  },
+  {
+    "year": 2024,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2024.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2024.tif",
+    "csv_sha256": "eaecf04bbc4cc4ac5e82480ed9dca79764ec33d3b3b87f8de4d1f6edebc4ae58",
+    "raster_sha256": "0ae6983d70858cd7c7f3272a175a82cc2d54297f3e446c97371dfba348aa0700",
+    "csv_bytes": 210891,
+    "raster_bytes": 4839508
+  },
+  {
+    "year": 2025,
+    "csv": "/content/drive/MyDrive/GEE_HanRiver_Samples_ByYear_SHAN/HanRiver_Training_2025.csv",
+    "raster": "/content/drive/MyDrive/GEE_HanRiver_Images_ByYear_SHAN/HanRiver_Predictors_2025.tif",
+    "csv_sha256": "35333f817fb0b5695fb28e9b19332d166732534fcdb9d5f1ffd43578b3676e5f",
+    "raster_sha256": "0fa0f0789f639cd5fd92874a197a8bcc0fd6430ab0e7497821f45c03ed25dbf5",
+    "csv_bytes": 104226,
+    "raster_bytes": 4843910
+  }
+]
