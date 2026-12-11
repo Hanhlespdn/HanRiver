@@ -1,6 +1,6 @@
 # HanRiver V14 | Research reproducibility package 1.1.0
 
-Companion software for **A domain-sensitive modelling framework for satellite-derived river-water change: Spatial–temporal validation and reporting-extent decomposition** (Han River, Vietnam, 2016–2025).
+Companion software for **A domain-sensitive computational framework for satellite-derived river-water change: Spatiotemporal validation and reporting-extent decomposition** (Han River, Vietnam, 2016–2025).
 
 This is a packaging update, not a new scientific experiment. The 22 Python files in `source/` are unchanged, as verified against the two archived run manifests. The portable launcher, archive checks and selected-result verification scripts are new utilities.
 
@@ -15,7 +15,7 @@ This is a packaging update, not a new scientific experiment. The 22 Python files
 
 ## Quick start (Linux)
 
-Extract the companion version 1.1.0 data ZIP to `../HanRiver_data`. Its new Zenodo DOI must be registered after the archive is uploaded. The previous record is identified by [10.5281/zenodo.24991877](https://doi.org/10.5281/zenodo.24991877) (identifier supplied by the depositor; publication not independently verified). Do not assume the previous record contains the new files.
+The companion version 1.1.0 dataset is identified in the current manuscript by [10.5281/zenodo.25006496](https://doi.org/10.5281/zenodo.25006496). This is a depositor-supplied identifier; publication, version metadata, licensing and public file access have not yet been independently verified. Once the record is published and its files are accessible, download the matching version 1.1.0 data ZIP and extract it to `../HanRiver_data`. Verify the archive before use. Do not substitute data from another version.
 
 ```sh
 python -m venv .venv
@@ -38,4 +38,4 @@ Both original source snapshots passed `CHECK_ONLY` in a separate Linux environme
 
 The full original GEE preprocessing workflow and original manuscript-specific figure/postprocessing scripts are not archived here. The new result-checking code recovers selected headline statistics; exact recreation of all publication figures and full end-to-end rerunning in the recorded environment have not been demonstrated. Archived mapped water changes are not independently surveyed channel changes. See `docs/REPRODUCIBILITY.md` and `docs/FIGURE_DATA.md`.
 
-Use the permanent commit URL for the exact software snapshot and cite the specific Zenodo data version after publication. See `docs/CITATION.md`. Authors must verify contributor metadata and software/data redistribution rights; no new software license is assigned by this packaging update.
+Use the permanent commit URL for the exact software snapshot and cite the specific Zenodo data version after publication and verification. See [citation and availability](docs/CITATION.md). The repository is publicly visible, but an open-source software license has not yet been assigned. The rights holder must confirm the software license and any third-party redistribution conditions before a LICENSE file is added. Dataset licensing is separate and must be verified against the Zenodo record. This documentation correction does not modify the scientific source snapshots, experimental configurations or results.

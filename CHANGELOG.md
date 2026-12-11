@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — documentation correction for version 1.1.0
+
+- Align manuscript title and companion data identifier with the current submission manuscript.
+- Clarify that publication and public access to the depositor-supplied dataset identifier have not yet been independently verified, and distinguish pending software licensing from dataset licensing.
+- Refresh package checksums for the edited documentation. No scientific source file, experimental configuration, archived result or software version is changed.
+
 ## 1.1.0 — 2026-12-09 (reproducibility packaging)
 
 - Preserve the 22 archived V14 Python files and their original checksums.
