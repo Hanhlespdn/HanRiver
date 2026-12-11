@@ -4,7 +4,7 @@ Manuscript title: **A domain-sensitive computational framework for satellite-der
 
 Repository: https://github.com/Hanhlespdn/HanRiver
 
-Packaging version: 1.1.0 (2026-12-09); documentation corrected 2026-12-11.
+Packaging version: 1.1.0 (2026-12-09); documentation and licensing updated 2026-12-11.
 
 Scientific source snapshots: HanRiver_V14_SHAN_20261205 and HanRiver_V14_Unified_Q1_SCIE_20261204.
 
@@ -12,14 +12,14 @@ Original version 1.1.0 software packaging snapshot: https://github.com/Hanhlespd
 
 ## Software citation
 
-Use the permanent commit URL for the exact software snapshot consulted. The original commit above is retained for provenance; for a subsequent licensed or documentation-corrected snapshot, cite that snapshot's own commit URL. The documentation correction does not change the original scientific source files or experiment results.
+Use the permanent commit URL for the exact software snapshot consulted and the metadata in [CITATION.cff](../CITATION.cff). The original commit above is retained for provenance; cite the licensed snapshot's own commit URL when using it. Documentation and licensing updates do not change the original scientific source files or experiment results.
 
 ## Data citation
 
 Companion version 1.1.0 dataset identifier supplied by the depositor and used in the current manuscript: [10.5281/zenodo.25006496](https://doi.org/10.5281/zenodo.25006496).
 
-Publication, version metadata, creators, license and public file access have not yet been independently verified. Before citing the dataset as publicly available, confirm the published version-specific record and use its exported citation metadata. Verify the downloaded archive with the provided checksum and result-checking scripts.
+The depositor confirmed access to the record on 2026-12-11. Anonymous public file access, published version metadata, creators and data licensing have not yet been independently verified. Before citing the dataset as publicly available, confirm the published version-specific record and use its exported citation metadata. Verify the downloaded archive with the provided checksum and result-checking scripts.
 
 ## License and contributor metadata
 
-Software and data licenses are separate. No open-source software license has yet been assigned. The rights holder must confirm the software license and redistribution rights before adding a LICENSE file. Verify the data license against the published Zenodo record. Confirm creator and affiliation metadata before creating a formal CITATION.cff file.
+The rights holder authorized release of the repository software under the [MIT License](../LICENSE) on 2026-12-11. External dependencies retain their own licenses. Software and data licenses are separate; verify the dataset license against the published Zenodo record. The software citation metadata identifies Le Ngoc Hanh as author and does not assign the dataset DOI to the software.

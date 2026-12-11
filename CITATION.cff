@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file and identify the exact Git commit used."
+title: "HanRiver V14: Research reproducibility package"
+type: software
+authors:
+  - family-names: Le
+    given-names: Ngoc Hanh
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/Hanhlespdn/HanRiver"

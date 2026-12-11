@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 — MIT licensing and citation metadata for version 1.1.0
+
+- Add the MIT License with the explicit authorization of the rights holder, Le Ngoc Hanh.
+- Add CITATION.cff for software citation and clarify the separation of software and dataset licenses.
+- Record the depositor's confirmation of access to Zenodo record 25006496 without asserting independently verified public file access or data license metadata.
+- Refresh the package checksum manifest. Original scientific source files, experimental configurations, archived results and the version number remain unchanged.
+
 ## 2026-12-11 — documentation correction for version 1.1.0
 
 - Align manuscript title and companion data identifier with the current submission manuscript.

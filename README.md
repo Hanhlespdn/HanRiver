@@ -15,7 +15,7 @@ This is a packaging update, not a new scientific experiment. The 22 Python files
 
 ## Quick start (Linux)
 
-The companion version 1.1.0 dataset is identified in the current manuscript by [10.5281/zenodo.25006496](https://doi.org/10.5281/zenodo.25006496). This is a depositor-supplied identifier; publication, version metadata, licensing and public file access have not yet been independently verified. Once the record is published and its files are accessible, download the matching version 1.1.0 data ZIP and extract it to `../HanRiver_data`. Verify the archive before use. Do not substitute data from another version.
+The companion version 1.1.0 dataset is identified in the current manuscript by [10.5281/zenodo.25006496](https://doi.org/10.5281/zenodo.25006496). The depositor confirmed access to the [Zenodo record](https://zenodo.org/records/25006496) on 2026-12-11. Anonymous public file access, published version metadata, and data licensing have not yet been independently verified. Download the matching version 1.1.0 data ZIP from that record when accessible and extract it to `../HanRiver_data`. Verify the archive before use. Do not substitute data from another version.
 
 ```sh
 python -m venv .venv
@@ -38,4 +38,8 @@ Both original source snapshots passed `CHECK_ONLY` in a separate Linux environme
 
 The full original GEE preprocessing workflow and original manuscript-specific figure/postprocessing scripts are not archived here. The new result-checking code recovers selected headline statistics; exact recreation of all publication figures and full end-to-end rerunning in the recorded environment have not been demonstrated. Archived mapped water changes are not independently surveyed channel changes. See `docs/REPRODUCIBILITY.md` and `docs/FIGURE_DATA.md`.
 
-Use the permanent commit URL for the exact software snapshot and cite the specific Zenodo data version after publication and verification. See [citation and availability](docs/CITATION.md). The repository is publicly visible, but an open-source software license has not yet been assigned. The rights holder must confirm the software license and any third-party redistribution conditions before a LICENSE file is added. Dataset licensing is separate and must be verified against the Zenodo record. This documentation correction does not modify the scientific source snapshots, experimental configurations or results.
+Use the permanent commit URL for the exact software snapshot and cite the specific Zenodo data version after verification. See [citation and availability](docs/CITATION.md) and [software citation metadata](CITATION.cff). The scientific source snapshots, experimental configurations and results are unchanged.
+
+## License
+
+The repository software is distributed under the [MIT License](LICENSE), as authorized by the rights holder. External dependencies remain subject to their respective licenses. The companion research dataset is governed separately by the license specified on its Zenodo record; the MIT License does not relicense that dataset.
