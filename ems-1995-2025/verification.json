@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "observed_years": 28,
+  "pairwise_comparisons": 378,
+  "fixed_support_ha": 6291.719999999999,
+  "endpoint_net_ha": -506.88,
+  "fixed_endpoint_net_ha": -443.43,
+  "scenario_count": 60,
+  "scenario_endpoint_net_min_ha": -549.18,
+  "scenario_endpoint_net_max_ha": -438.47999999999996,
+  "all_scenarios_negative": true,
+  "endpoint_persistence_with_intervening_change_pct": 16.806628597021614,
+  "one_year_median_jaccard": 0.8941771780580815,
+  "thirty_year_jaccard": 0.542654028436019,
+  "recent_compensation_pct": 95.16483516483515,
+  "recent_within_510m_pct": 28.57142857142857,
+  "historical_valid_records": 7640,
+  "historical_OA_pct": 92.05497382198953,
+  "historical_confusion_matrix": [
+    [
+      3879,
+      416
+    ],
+    [
+      191,
+      3154
+    ]
+  ],
+  "historical_probability_scores_recomputed": 112,
+  "full_model_refit": false,
+  "independent_transition_validation": false
+}
